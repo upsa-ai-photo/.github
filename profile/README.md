@@ -2,8 +2,6 @@
   <img src="https://upsa.app/white.png" alt="UPSA" width="80" />
 </p>
 
-<h1 align="center">UPSA</h1>
-
 <p align="center">
   <strong>AI-Powered Photo Enhancement</strong>
 </p>
