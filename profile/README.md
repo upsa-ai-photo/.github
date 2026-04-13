@@ -24,5 +24,5 @@
 ---
 
 <p align="center">
-  <sub>Built with care in Istanbul.</sub>
+  <sub>Built with care in Izmir.</sub>
 </p>
